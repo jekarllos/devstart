@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Página inicial - modelo HTML básico" />
+    <title>Início — Meu site</title>
+    <!-- Link para CSS opcional -->
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <header>
+        <h1>Meu site</h1>
+        <nav>
+            <ul>
+                <li><a href="#">Início</a></li>
+                <li><a href="#">Sobre</a></li>
+                <li><a href="#">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Bem-vindo</h2>
+            <p>Este é um modelo HTML básico. Comece a editar <code>index.html</code> e adicione seu conteúdo.</p>
+        </section>
+
+        <section>
+            <h2>Recursos</h2>
+            <ul>
+                <li>HTML5 semântico</li>
+                <li>Meta viewport para dispositivos móveis</li>
+                <li>Link para folha de estilos externa</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="year"></span> Meu site</p>
+    </footer>
+
+    <script>
+        // Script mínimo para colocar o ano atual
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
